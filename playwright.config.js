@@ -52,7 +52,8 @@ export default defineConfig({
         storageState: '.auth/user.json',
         screenshot: 'on',
         trace: 'on',
-        video: 'on'
+        video: 'on',
+        headless: false
       },
     },
 
@@ -68,6 +69,10 @@ export default defineConfig({
         ignoreHTTPSErrors: true
 
       }
+    },
+    {
+      name: 'api',
+      testMatch: /.*\.api\.spec\.ts/,
     }
 
     // {

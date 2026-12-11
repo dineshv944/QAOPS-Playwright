@@ -5,7 +5,7 @@
       "value": "standard_user",
       "domain": "www.saucedemo.com",
       "path": "/",
-      "expires": 1795687602,
+      "expires": 1796904975,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -17,11 +17,11 @@
       "localStorage": [
         {
           "name": "backtrace-guid",
-          "value": "eb526441-8701-4e71-b15f-ae44fde84c8a"
+          "value": "1242b599-69ad-44fe-b3e0-4fad071fd3e3"
         },
         {
           "name": "backtrace-last-active",
-          "value": "1795687002596"
+          "value": "1796904375011"
         }
       ]
     }
